@@ -25,23 +25,17 @@
 
 ### 如何在侧边栏显示该文档：
 
-打开根目录下的 `sidebar.json` 文件，并参考下述示例将其添加到对应的分组中：
+打开仓库根目录的 `.vitepress/config.mts`，参考下述示例将其添加到 `locales['zh-cn'].themeConfig.sidebar` 对应的分组中：
 
-```json
+```ts
 {
-  "group": "播放器配置",
-  "items": [
-    // ... 其他播放器
-    {
-      "title": "你的播放器名称",
-      "path": "docs/zh-cn/player-cfg/your-player-file.md",
-      "badge": {
-        "text": "Config",
-        "variant": "note"
-      }
-    }
-  ]
+  "text": "你的播放器名称 <span class=\"VPBadge info\" style=\"margin-left:6px;transform:translateY(-2px);\">Config</span>",
+  "link": "/zh-cn/docs/player-cfg/your-player-file"
 }
 ```
 
-*提示：`badge` 属性为可选。通常配置类提醒使用 `"variant": "note"`，限制类提醒使用 `"variant": "caution"`。*
+*提示：*
+
+- *`link` 为页面路径，不带 `.md` 扩展名。*
+- *徽章为可选，是在 `text` 末尾拼接的 HTML `<span>`。常用 `VPBadge info`（蓝色，如 `Config`）与 `VPBadge warning`（黄色，如 `Limited`）。*
+- *如已有英文页面，请在 `locales.root.themeConfig.sidebar` 中同步添加对应条目（`link` 使用 `/docs/player-cfg/...`）。*

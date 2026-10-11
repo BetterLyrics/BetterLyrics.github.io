@@ -25,23 +25,17 @@
 
 ### How to display this doc on the sidebar:
 
-Open the `sidebar.json` file in the root directory and add your entry to the corresponding section. See the example below:
+Open `.vitepress/config.mts` in the repository root and add your entry to the corresponding group in `locales.root.themeConfig.sidebar`. See the example below:
 
-```json
+```ts
 {
-  "group": "Player Config",
-  "items": [
-    // ... other players
-    {
-      "title": "Your Player Name",
-      "path": "docs/player-cfg/your-player-file.md",
-      "badge": {
-        "text": "Config",
-        "variant": "note"
-      }
-    }
-  ]
+  "text": "Your Player Name <span class=\"VPBadge info\" style=\"margin-left:6px;transform:translateY(-2px);\">Config</span>",
+  "link": "/docs/player-cfg/your-player-file"
 }
 ```
 
-*Note: The `badge` property is optional. Common variants are `"note"` (default blue) and `"caution"` (yellow/orange).*
+*Notes:*
+
+- *The `link` is the page path without the `.md` extension.*
+- *Badges are optional HTML `<span>`s appended to `text`. Common ones are `VPBadge info` (blue, e.g. `Config`) and `VPBadge warning` (yellow, e.g. `Limited`).*
+- *If the Chinese page exists, add the same entry (with a `/zh-cn/docs/player-cfg/...` link) to `locales['zh-cn'].themeConfig.sidebar` as well.*
