@@ -6,6 +6,6 @@
 
 **需配置**。
 
-请安装 [bodianhelper 插件](https://github.com/Jerry-Z07/bodianhelper) 并按照项目页内的说明操作
+请安装 [bodianhelper 插件](https://github.com/Jerry-Z07/bodianhelper)并按照项目页内的说明操作
 
 [^1]: [百度百科](https://baike.baidu.com/item/%E6%B3%A2%E7%82%B9%E9%9F%B3%E4%B9%90/55508576)

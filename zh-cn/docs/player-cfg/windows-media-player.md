@@ -6,6 +6,6 @@
 
 **受限**。
 
-仅支持 **新版媒体播放器** (Media Player)。**不支持** 旧版 Windows Media Player (Legacy)。
+仅支持**新版媒体播放器** (Media Player)。**不支持**旧版 Windows Media Player (Legacy)。
 
 [^1]: [Wikipedia](https://zh.wikipedia.org/wiki/Windows_Media_Player)

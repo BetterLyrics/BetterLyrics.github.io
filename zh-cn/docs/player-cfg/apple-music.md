@@ -8,9 +8,9 @@
 
 ### 专项优化
 
-尽管 Apple Music 原生支持 SMTC，BetterLyrics 仍尽力为其进行了 **特殊适配**：
+尽管 Apple Music 原生支持 SMTC，BetterLyrics 仍尽力为其进行了**特殊适配**：
 
 * **元数据格式化**：自动清洗传输过来的原始信息，分离歌名与歌手。
-* **时间轴防抖**：针对 Apple Music 时间轴数据传输不稳定的特性，内置了 **补偿预设**，有效消除进度跳变，确保歌词滚动平滑流畅。
+* **时间轴防抖**：针对 Apple Music 时间轴数据传输不稳定的特性，内置了**补偿预设**，有效消除进度跳变，确保歌词滚动平滑流畅。
 
 [^1]: [Wikipedia](https://zh.wikipedia.org/wiki/Apple_Music)

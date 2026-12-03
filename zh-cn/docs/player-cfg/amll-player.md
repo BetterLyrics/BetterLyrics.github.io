@@ -1,6 +1,6 @@
 # AMLL Player
 
-> 一个通过 本地音乐文件/WebSocket Server 获取音频播放信息的独立歌词页面播放器。[^1]
+> 一个通过本地音乐文件/WebSocket Server 获取音频播放信息的独立歌词页面播放器。[^1]
 
 ## 适配说明
 

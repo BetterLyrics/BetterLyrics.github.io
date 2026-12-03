@@ -8,11 +8,11 @@
 
 ### 基础设置
 
-请使用较新版本客户端，并在设置中开启 **显示系统媒体传输控制（SMTC）**。
+请使用较新版本客户端，并在设置中开启**显示系统媒体传输控制（SMTC）**。
 
 ### 精准匹配
 
-请安装 [QQMusic-ID-Injector 插件](https://github.com/apoint123/QQMusic-ID-Injector)，并将 **QQ 音乐** 歌词源置于首位。
+请安装 [QQMusic-ID-Injector 插件](https://github.com/apoint123/QQMusic-ID-Injector)，并将 **QQ 音乐**歌词源置于首位。
 
 > [!WARNING]
 > **免责声明**

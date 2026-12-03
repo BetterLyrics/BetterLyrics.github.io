@@ -8,16 +8,16 @@
 
 ### 基础设置
 
-请 **按顺序** 安装以下组件：
+请**按顺序**安装以下组件：
 1. **基础框架**：安装 [BetterNCM](https://microblock.cc/betterncm)。
 2. **对接插件**：安装完 BetterNCM 后，启动网易云并在 BetterNCM 插件市场中安装 InfLink-rs
 
 另附Github项目页[InfLink-rs](https://github.com/apoint123/inflink-rs)。
 
-如遇 BetterNCM 相关的问题，请前往 [用户文档（社区）](https://my.feishu.cn/docx/UZkSd9d46o4fVOxaPNBcGXSenme) 查看解决方案。
+如遇 BetterNCM 相关的问题，请前往[用户文档（社区）](https://my.feishu.cn/docx/UZkSd9d46o4fVOxaPNBcGXSenme)查看解决方案。
 
 ### 精准匹配
 
-如需体验精准匹配，请确保 **网易云音乐** 在歌词源列表中置于首位。
+如需体验精准匹配，请确保**网易云音乐**在歌词源列表中置于首位。
 
 [^1]: [Wikipedia](https://zh.wikipedia.org/wiki/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90)
