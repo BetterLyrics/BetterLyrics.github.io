@@ -31,3 +31,9 @@ Once development is complete, build the plugin project directly. Upon a successf
 - **Plugin Installation Package (`.blp`)**: Located at `BetterLyrics.Plugins.Template/Dist`
 
 > 💡 **Tip**: If you need to improve or add multi-language support later, simply modify the contents in `Langs` and rebuild the project.
+
+## 6. SDK Reference
+
+The plugin template is built on top of `BetterLyrics.Sdk`. For detailed documentation of the interfaces, base classes, settings attributes, and context services available to plugins, see:
+
+- [BetterLyrics.Sdk documentation](https://github.com/jayfunc/BetterLyrics/tree/dev/src/BetterLyrics.DotNet/BetterLyrics.Sdk)

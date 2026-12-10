@@ -30,3 +30,9 @@ git clone https://github.com/jayfunc/BetterLyrics.git
 * **插件安装包 (`.blp`)**：位于 `BetterLyrics.Plugins.Template/Dist`
 
 > 💡 **提示**：如果后续需要完善或新增多语言支持，只需修改 `Langs` 中的内容并重新编译即可。
+
+## 6. SDK 参考
+
+插件模板基于 `BetterLyrics.Sdk` 构建。插件可用的接口、基类、设置特性与上下文服务的详细说明，请参见：
+
+* [BetterLyrics.Sdk 文档](https://github.com/jayfunc/BetterLyrics/tree/dev/src/BetterLyrics.DotNet/BetterLyrics.Sdk)
