@@ -11,11 +11,11 @@ BetterLyrics primarily retrieves playback information via the **[System Media Tr
 
 ### 1. Out of the Box (Native SMTC Support)
 Modern players that fully integrate with **SMTC** typically require **no configuration** and work immediately.
-* **Includes**: Spotify, Apple Music, Media Player (New), Chrome/Edge browsers, etc.
+* **Includes**: Spotify, Apple Music, Media Player, Chrome/Edge browsers, etc.
 
 ### 2. Configuration Required (Plugins/Settings)
 Some legacy players or heavily customized software require **installing specific plugins** or **enabling specific settings** to expose playback information.
-* **Includes**: AIMP, foobar2000, NetEase Cloud Music, QQ Music, etc.
+* **Includes**: AIMP, foobar2000, Windows Media Player (Legacy), NetEase Cloud Music, QQ Music, etc.
 
 | Badge | Meaning | Description |
 | :--- | :--- | :--- |

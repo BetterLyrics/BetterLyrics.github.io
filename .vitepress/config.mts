@@ -118,6 +118,10 @@ export default defineConfig({
                 "link": "/docs/player-cfg/lx-music"
               },
               {
+                "text": "Media Player",
+                "link": "/docs/player-cfg/media-player"
+              },
+              {
                 "text": "Microsoft Edge",
                 "link": "/docs/player-cfg/microsoft-edge"
               },
@@ -162,7 +166,7 @@ export default defineConfig({
                 "link": "/docs/player-cfg/spotify"
               },
               {
-                "text": "Windows Media Player <span class=\"VPBadge warning\" style=\"margin-left:6px;transform:translateY(-2px);\">Limited</span>",
+                "text": "Windows Media Player (Legacy) <span class=\"VPBadge info\" style=\"margin-left:6px;transform:translateY(-2px);\">Config</span>",
                 "link": "/docs/player-cfg/windows-media-player"
               }
             ],
@@ -424,6 +428,10 @@ export default defineConfig({
                 "link": "/zh-cn/docs/player-cfg/lx-music"
               },
               {
+                "text": "Media Player",
+                "link": "/zh-cn/docs/player-cfg/media-player"
+              },
+              {
                 "text": "Microsoft Edge",
                 "link": "/zh-cn/docs/player-cfg/microsoft-edge"
               },
@@ -468,7 +476,7 @@ export default defineConfig({
                 "link": "/zh-cn/docs/player-cfg/spotify"
               },
               {
-                "text": "Windows Media Player <span class=\"VPBadge warning\" style=\"margin-left:6px;transform:translateY(-2px);\">Limited</span>",
+                "text": "Windows Media Player（旧版） <span class=\"VPBadge info\" style=\"margin-left:6px;transform:translateY(-2px);\">Config</span>",
                 "link": "/zh-cn/docs/player-cfg/windows-media-player"
               }
             ],

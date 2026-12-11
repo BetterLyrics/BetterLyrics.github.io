@@ -11,11 +11,11 @@ BetterLyrics 主要通过**[系统媒体传输控制（SMTC）](https://learn.mi
 
 ### 1. 开箱即用（原生支持 SMTC）
 凡是完整接入了 **SMTC** 的现代播放器，通常**无需任何配置**即可直接使用。
-* **包括**：Spotify, Apple Music, Windows Media Player（新版）, Chrome/Edge 浏览器等。
+* **包括**：Spotify, Apple Music, Media Player, Chrome/Edge 浏览器等。
 
 ### 2. 需要配置（插件/设置）
 部分传统播放器或深度定制的软件，需要**安装专用插件**或**开启特定开关**才能对外暴露播放信息。
-* **包括**：AIMP, foobar2000, 网易云音乐, QQ 音乐等。
+* **包括**：AIMP, foobar2000, Windows Media Player（旧版）, 网易云音乐, QQ 音乐等。
 
 ## 标签说明
 
