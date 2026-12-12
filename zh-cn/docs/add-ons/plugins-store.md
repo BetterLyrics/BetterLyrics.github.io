@@ -2,6 +2,7 @@
 
 <div class="card-grid">
   <a href="https://github.com/BetterLyrics/BetterLyrics.Plugins.Transliteration.Romaji/releases/latest" class="link-card" target="_blank" rel="noopener noreferrer"><div class="link-card-title">Romaji Converter</div><div class="link-card-desc">将日语汉字/假名转换为罗马音。</div></a>
+  <a href="https://github.com/BetterLyrics/BetterLyrics.Plugins.PostProcessor.JapaneseKanji/releases/latest" class="link-card" target="_blank" rel="noopener noreferrer"><div class="link-card-title">Japanese Kanji Restorer</div><div class="link-card-desc">恢复被简体中文替换的日文汉字，并将旧字体/繁体字形规范为现代新字体。</div></a>
   <a href="https://github.com/pliok7485/BetterLyrics-AI-Lyrics-Translation-Assistant/releases/latest" class="link-card" target="_blank" rel="noopener noreferrer"><div class="link-card-title">AI 歌词翻译助手</div><div class="link-card-desc">这是一个用 AI 生成的 LibreTranslate 转接器。只要填入你的 AI API 密钥，就能将其伪装成 LibreTranslate 服务器，实现利用 AI 来翻译你的音乐歌词。</div></a>
   <a href="https://github.com/NimiGames68/Musixmatch-BetterLyrics/releases/latest" class="link-card" target="_blank" rel="noopener noreferrer"><div class="link-card-title">Musixmatch</div><div class="link-card-desc">增加 Musixmatch 作为歌词源。</div></a>
   <a href="https://github.com/jayfunc/CarpeCast" class="link-card" target="_blank" rel="noopener noreferrer"><div class="link-card-title">CarpeCast</div><div class="link-card-desc">局域网内同步 Android/macOS 媒体播放状态至 Windows，并支持远程控制。</div></a>
