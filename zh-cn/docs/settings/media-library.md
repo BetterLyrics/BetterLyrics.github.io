@@ -1,4 +1,4 @@
-# [媒体库](betterlyrics://settings/MediaLib)
+# [媒体库](betterlyrics://settings/medialib)
 
 在此管理你的本地音乐文件夹以及媒体库的扫描和索引行为。
 

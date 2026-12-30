@@ -11,7 +11,7 @@
 ::: info 插件与独立程序
 
 - **插件**：以 `.blp` 安装包分发的 BetterLyrics 插件，下载后可直接在应用内安装（见下方安装说明）。
-- **独立程序**：配合 BetterLyrics 使用的独立软件，**不是**可安装的插件，请按其仓库中的说明单独安装和配置——例如运行“AI 歌词翻译助手”后，将其地址填入 **设置 → 播放源与歌词处理 → 歌词处理 → LibreTranslate** 的服务器地址。
+- **独立程序**：配合 BetterLyrics 使用的独立软件，**不是**可安装的插件，请按其仓库中的说明单独安装和配置——例如运行“AI 歌词翻译助手”后，将其地址填入 [设置 → 播放源与歌词处理 → 歌词处理 → LibreTranslate](betterlyrics://settings/playbacklib/lyricsprocessing) 的服务器地址。
 
 :::
 
@@ -22,7 +22,7 @@
 以下步骤适用于标注为**插件**的卡片。
 1. 点击插件卡片进入其 GitHub Release 页面。
 2. 从最新发布的 Assets 中下载以 `.blp` 结尾的插件安装包。
-3. **自动安装**：直接双击 `.blp` 文件即可自动安装。你也可以进入**设置** -> [**插件**](betterlyrics://settings/Plugins)，点按“**安装插件**”，选择 `.blp` 文件进行安装。安装或更新插件前会弹出确认对话框，确认后应用会自动重启。
+3. **自动安装**：直接双击 `.blp` 文件即可自动安装。你也可以进入 [设置 → 插件](betterlyrics://settings/plugins)，点按“**安装插件**”，选择 `.blp` 文件进行安装。安装或更新插件前会弹出确认对话框，确认后应用会自动重启。
 4. **手动安装**（仅在自动安装失败时使用）：
    1. 彻底关闭 BetterLyrics。
    2. 将插件解压缩至目录：`%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalState\plugins`

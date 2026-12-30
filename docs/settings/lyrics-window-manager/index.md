@@ -1,4 +1,4 @@
-# [Lyrics Window Manager](betterlyrics://settings/LyricsWindowMgr)
+# [Lyrics Window Manager](betterlyrics://settings/lyricswindowmgr)
 
 The **Lyrics Window Manager** allows you to manage and customize individual lyrics windows. BetterLyrics supports displaying multiple lyrics windows simultaneously, and each window can have its own completely independent configuration.
 
@@ -23,7 +23,7 @@ Below, you will see a list of your current lyrics windows (e.g., Standard Mode, 
   - **Delete**: Remove a custom window configuration (the default window cannot be deleted).
   - **Move to monitor**: Move the window to another monitor.
 - **Importing a mode**: **Import** opens an **Import mode** dialog. Drop or choose a `.blm` mode package, a `.zip` archive or a plain mode `.json` file on the left (required). A `.blm` package also fills the layout on the right: a bundled built-in layout is matched to the local built-in layout, while a bundled custom layout is added as a new custom layout. Alternatively, on the right you can pick an existing layout profile or drop/choose a layout `.json` file (added as a new custom layout). The imported window is linked to the chosen layout automatically, and imported window and layout records receive fresh IDs.
-- **`.blm` file association**: Opening or double-clicking a `.blm` file associated with BetterLyrics opens **Settings → Lyrics Window Manager** with the **Import mode** dialog already prefilled with that package.
+- **`.blm` file association**: Opening or double-clicking a `.blm` file associated with BetterLyrics opens [Settings → Lyrics Window Manager](betterlyrics://settings/lyricswindowmgr) with the **Import mode** dialog already prefilled with that package.
 
 ## Window Configuration Panel
 

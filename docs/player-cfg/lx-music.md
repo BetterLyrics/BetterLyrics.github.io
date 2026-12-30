@@ -9,6 +9,6 @@
 Please follow these configuration steps:
 
 1. **LX Music**: In Settings under **Open API**, check **Enable Open API Service**.
-2. **BetterLyrics**: Enter the corresponding server address in the [**Playback Source**](betterlyrics://settings/playbacklib) section.
+2. **BetterLyrics**: Enter the corresponding server address in [**Settings → Playback Source and Lyrics Processing**](betterlyrics://settings/playbacklib/general).
 
 [^1]: [GitHub](https://github.com/lyswhut/lx-music-desktop)

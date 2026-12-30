@@ -11,7 +11,7 @@
 ::: info Plugin vs. standalone app
 
 - **Plugin**: A BetterLyrics plugin distributed as a `.blp` package. Download it and install it directly in the app (see the installation guide below).
-- **Standalone app**: A separate program that works alongside BetterLyrics and is **not** installed as a plugin. Set it up by following the instructions in its own repository — for example, run the AI Lyrics Translation Assistant and enter its address as the LibreTranslate server under **Settings → Playback Source and Lyrics Processing → Lyrics Processing → LibreTranslate**.
+- **Standalone app**: A separate program that works alongside BetterLyrics and is **not** installed as a plugin. Set it up by following the instructions in its own repository — for example, run the AI Lyrics Translation Assistant and enter its address as the LibreTranslate server under [Settings → Playback Source and Lyrics Processing → Lyrics Processing → LibreTranslate](betterlyrics://settings/playbacklib/lyricsprocessing).
 
 :::
 
@@ -22,7 +22,7 @@ More plugins are on the way...
 The following steps apply to cards labeled **Plugin**.
 1. Click the plugin link to open its GitHub release page.
 2. Download the `.blp` file from the latest release assets.
-3. **Auto Install**: Double-click the `.blp` file to install it automatically. Alternatively, go to **Settings** -> **Plugins**, click **Install Plugin**, and select the `.blp` file. A confirmation dialog appears before installing or updating a plugin; after you confirm, the app restarts.
+3. **Auto Install**: Double-click the `.blp` file to install it automatically. Alternatively, go to [Settings → Plugins](betterlyrics://settings/plugins), click **Install Plugin**, and select the `.blp` file. A confirmation dialog appears before installing or updating a plugin; after you confirm, the app restarts.
 4. **Manual Install** (If auto-install fails):
    1. Completely close BetterLyrics.
    2. Extract the plugin into: `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalState\plugins`

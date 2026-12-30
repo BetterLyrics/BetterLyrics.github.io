@@ -1,4 +1,4 @@
-# [Plugins](betterlyrics://settings/Plugins)
+# [Plugins](betterlyrics://settings/plugins)
 
 Manage extensions and language parsers in BetterLyrics.
 

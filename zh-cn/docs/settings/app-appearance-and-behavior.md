@@ -1,6 +1,6 @@
-# [应用外观与行为](betterlyrics://settings/App)
+# [应用外观与行为](betterlyrics://settings/app/appearance)
 
-**应用外观与行为**设置页分为多个选项卡：应用外观、窗口、快捷键、系统托盘、小组件（仅 Windows 11）和高级。
+**应用外观与行为**设置页分为多个选项卡：[应用外观](betterlyrics://settings/app/appearance)、[窗口](betterlyrics://settings/app/window)、[快捷键](betterlyrics://settings/app/shortcut)、[系统托盘](betterlyrics://settings/app/systemtray)、[小组件](betterlyrics://settings/app/widgets)（仅 Windows 11）和[高级](betterlyrics://settings/app/advanced)。
 
 ## 应用外观
 

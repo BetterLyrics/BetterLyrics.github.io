@@ -2,7 +2,7 @@
 
 ### How to move and resize the window?
 
-If you cannot select or move the window, please check if you have set the `Draggable Area` option to `None` by mistake in the `Window` settings under [`Lyrics Window Manager`](betterlyrics://settings/lyricswindowmgr).
+If you cannot select or move the window, please check if you have set the `Draggable Area` option to `None` by mistake in [Settings → Lyrics Window Manager → Window](betterlyrics://settings/lyricswindowmgr).
 
 ### I can't see any buttons / The bottom command bar is hidden
 
@@ -16,7 +16,7 @@ When the window is too small to display the panel, you can only show the playbac
 
 ### What are the default shortcuts?
 
-Only the `Lyrics Window Switcher` shortcut (`Ctrl + Alt + S`) is enabled out of the box. Other shortcuts are pre-filled with the combinations below, but each has its own enable switch in `Settings` -> [`App Appearance & Behavior`](betterlyrics://settings/app) -> `Shortcuts` and only works after you turn it on:
+Only the `Lyrics Window Switcher` shortcut (`Ctrl + Alt + S`) is enabled out of the box. Other shortcuts are pre-filled with the combinations below, but each has its own enable switch in [Settings → App Appearance & Behavior → Shortcuts](betterlyrics://settings/app/shortcut) and only works after you turn it on:
 
 - `Ctrl + Alt + H`: Show/Hide lyrics window
 - `Ctrl + Alt + S`: Open the Lyrics Window Switcher (enabled by default)

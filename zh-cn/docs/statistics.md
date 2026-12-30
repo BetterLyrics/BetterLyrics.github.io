@@ -1,4 +1,4 @@
-# 统计
+# [统计](betterlyrics://stats)
 
 **统计**窗口（应用内标题为**音乐回忆录**）用于汇总你的听歌历史，并生成个性化的收听报告。
 
@@ -37,5 +37,5 @@
 
 - 拖动行可调整搜索顺序。
 - 使用开关启用或禁用各个来源：**网易云音乐**与 **Last.fm**。
-- Last.fm 歌手头像搜索需要自备 Last.fm Pro 密钥，可在[集成](/zh-cn/docs/settings/playback-source-and-lyrics-processing/integration)中切换凭据模式。
+- Last.fm 歌手头像搜索需要自备 Last.fm Pro 密钥，可在 [设置 → 播放源与歌词处理 → 集成](betterlyrics://settings/playbacklib/integration) 中切换凭据模式。
 - 若都找不到头像，将回退到热门曲目的专辑封面或艺术家的首字母。

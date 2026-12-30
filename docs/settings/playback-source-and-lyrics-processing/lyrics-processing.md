@@ -1,4 +1,4 @@
-# Lyrics Processing
+# [Lyrics Processing](betterlyrics://settings/playbacklib/lyricsprocessing)
 
 Configure how raw lyrics are parsed, translated, adjusted and saved.
 

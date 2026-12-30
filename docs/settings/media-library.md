@@ -1,4 +1,4 @@
-# [Media Library](betterlyrics://settings/MediaLib)
+# [Media Library](betterlyrics://settings/medialib)
 
 Manage your local music folders and scanning behaviors.
 

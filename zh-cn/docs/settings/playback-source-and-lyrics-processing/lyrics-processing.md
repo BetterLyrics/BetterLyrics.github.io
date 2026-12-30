@@ -1,4 +1,4 @@
-# 歌词处理
+# [歌词处理](betterlyrics://settings/playbacklib/lyricsprocessing)
 
 配置原始歌词文本如何被解析、翻译、调整以及保存。
 

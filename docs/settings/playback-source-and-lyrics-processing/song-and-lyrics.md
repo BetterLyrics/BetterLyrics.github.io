@@ -44,7 +44,7 @@ Fine-tune timing for this song only. The slider ranges from -5000 ms to +5000 ms
 - It is independent of, and stacks with, the [playback source timeline offset](/docs/settings/playback-source-and-lyrics-processing/playback-source), and is stored per song and per lyrics source.
 - Offsets embedded in LRC (`[offset]`) and TTML (`lyricOffset`) files are applied automatically at parse time before this adjustment.
 
-You can also adjust the offset with the **per-song lyrics advance / delay shortcuts** in [Settings → App Appearance & Behavior → Shortcuts](/docs/settings/app-appearance-and-behavior) (100 ms per press, with a toast showing the current offset).
+You can also adjust the offset with the **per-song lyrics advance / delay shortcuts** in [Settings → App Appearance & Behavior → Shortcuts](betterlyrics://settings/app/shortcut) (100 ms per press, with a toast showing the current offset).
 
 ## Lyrics Sources & Results (Middle Column)
 
@@ -64,7 +64,7 @@ Selecting a result (or viewing the lyrics currently in effect) shows them here; 
 
 - The track selector lists every available track (Original, Translation, Transliteration, etc.) with language, word-by-word and provider tags.
 - Click the play button next to any line to seek to that line.
-- Use **Save lyrics** to export the lyrics as `.lrc` or `.ttml`. Format options, file name pattern and save location are configured under [Lyrics Processing](/docs/settings/playback-source-and-lyrics-processing/lyrics-processing) → **Lyrics Saving**.
+- Use **Save lyrics** to export the lyrics as `.lrc` or `.ttml`. Format options, file name pattern and save location are configured under [Settings → Playback Source and Lyrics Processing → Lyrics Processing → Lyrics Saving](betterlyrics://settings/playbacklib/lyricsprocessing).
 
 ## Saving & Resetting
 

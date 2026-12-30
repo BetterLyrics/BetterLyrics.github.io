@@ -76,7 +76,7 @@ Recommended for use with <Badge type="info" text="Quick Controls Layout" />
 ::: tip
 A `.blm` mode package bundles a mode together with its recommended layout in a single file:
 1. Click **Download mode + recommended layout (.blm)** on the mode card (for a mode whose recommended layout is built-in, click **Download mode (.blm)**).
-2. If BetterLyrics is installed with the `.blm` file association, simply double-click the downloaded `.blm` file. Otherwise open **Settings** -> [**Lyrics Window Manager**](betterlyrics://settings/LyricsWindowMgr) -> **Import** and drop or choose the `.blm` file.
+2. If BetterLyrics is installed with the `.blm` file association, simply double-click the downloaded `.blm` file. Otherwise open [**Settings → Lyrics Window Manager**](betterlyrics://settings/lyricswindowmgr) -> **Import** and drop or choose the `.blm` file.
 3. The **Import mode** dialog opens with the mode and layout prefilled. A bundled built-in layout is matched to your local built-in layout, while a bundled custom layout is added as a new custom layout. You can still replace the layout on the right with an existing layout if you prefer.
 4. Click **Import**. The imported mode is linked to the chosen layout automatically.
 
@@ -84,4 +84,4 @@ If you prefer separate files, use the **Mode only (.json)** / **Layout only (.js
 :::
 
 1. Click **Download mode + recommended layout (.blm)** (or a separate `.json` link) on the mode card to save the file to your computer.
-2. Open BetterLyrics, go to **Settings** -> [**Lyrics Window Manager**](betterlyrics://settings/LyricsWindowMgr) -> **Import**, then drop or choose the downloaded file in the **Import mode** dialog. You can also double-click a `.blm` file to open the dialog directly.
+2. Open BetterLyrics, go to [**Settings → Lyrics Window Manager**](betterlyrics://settings/lyricswindowmgr) -> **Import**, then drop or choose the downloaded file in the **Import mode** dialog. You can also double-click a `.blm` file to open the dialog directly.

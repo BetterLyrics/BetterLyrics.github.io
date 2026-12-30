@@ -1,4 +1,4 @@
-# [插件](betterlyrics://settings/Plugins)
+# [插件](betterlyrics://settings/plugins)
 
 管理 BetterLyrics 中的扩展引擎和语言解析器。
 

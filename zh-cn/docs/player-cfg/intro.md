@@ -7,7 +7,7 @@
 
 ## 核心机制说明
 
-BetterLyrics 主要通过**[系统媒体传输控制（SMTC）](https://learn.microsoft.com/zh-cn/windows/uwp/audio-video-camera/integrate-with-systemmediatransportcontrols)**来获取播放信息。根据适配难度，播放器通常分为两类：
+BetterLyrics 主要通过 **[系统媒体传输控制（SMTC）](https://learn.microsoft.com/zh-cn/windows/uwp/audio-video-camera/integrate-with-systemmediatransportcontrols)** 来获取播放信息。根据适配难度，播放器通常分为两类：
 
 ### 1. 开箱即用（原生支持 SMTC）
 凡是完整接入了 **SMTC** 的现代播放器，通常**无需任何配置**即可直接使用。

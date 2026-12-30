@@ -44,7 +44,7 @@
 - 与[播放源时间轴偏移](/zh-cn/docs/settings/playback-source-and-lyrics-processing/playback-source)相互独立并叠加，按歌曲与歌词来源分别保存。
 - LRC（`[offset]`）与 TTML（`lyricOffset`）文件中内嵌的偏移会在解析时自动应用，并叠加在此调整之前。
 
-你也可以通过[设置 → 应用外观与行为 → 快捷键](/zh-cn/docs/settings/app-appearance-and-behavior)中的**单曲歌词提前 / 延后快捷键**调整偏移（每次 100 毫秒，并通过提示显示当前偏移值）。
+你也可以通过 [设置 → 应用外观与行为 → 快捷键](betterlyrics://settings/app/shortcut) 中的**单曲歌词提前 / 延后快捷键**调整偏移（每次 100 毫秒，并通过提示显示当前偏移值）。
 
 ## 歌词来源与搜索结果（中栏）
 
@@ -64,7 +64,7 @@
 
 - 轨道下拉框列出所有可用轨道（原文、译文、音译等），并显示语言、逐字与来源标签。
 - 点击任意行左侧的播放按钮可跳转到该行。
-- 使用**保存歌词**可导出 `.lrc` 或 `.ttml` 文件；格式选项、文件名格式与保存位置在[歌词处理](/zh-cn/docs/settings/playback-source-and-lyrics-processing/lyrics-processing) → **歌词保存**中配置。
+- 使用**保存歌词**可导出 `.lrc` 或 `.ttml` 文件；格式选项、文件名格式与保存位置在 [设置 → 播放源与歌词处理 → 歌词处理 → 歌词保存](betterlyrics://settings/playbacklib/lyricsprocessing) 中配置。
 
 ## 保存与重置
 

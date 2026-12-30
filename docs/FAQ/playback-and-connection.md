@@ -11,6 +11,6 @@ Some players require extra configuration. Please check [here](/docs/player-cfg/i
 ### How to play local songs via this software?
 
 1. Ensure the local songs folder has been added to the software (Refer to Step 1 in [How to set up local lyrics sources?](/docs/FAQ/lyrics-display)).
-2. Open `Music Gallery`.
+2. Open [Music Gallery](betterlyrics://player).
    - Can be opened via the book button in the top-left area of the lyrics window.
    - Or by right-clicking the software icon in the system tray and selecting "Music Gallery".

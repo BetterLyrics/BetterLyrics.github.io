@@ -1,4 +1,4 @@
-# Statistics
+# [Statistics](betterlyrics://stats)
 
 The **Statistics** window (titled **Music Memoir** inside the app) summarizes your listening history and generates a personalized listening report.
 
@@ -37,5 +37,5 @@ Click **Artist image source settings** in the header to configure where artist i
 
 - Drag rows to change the search order.
 - Use the switches to enable or disable each source: **NetEase Cloud Music** and **Last.fm**.
-- Last.fm artist image search requires your own Last.fm Pro key; switch the credential mode under [Integration](/docs/settings/playback-source-and-lyrics-processing/integration).
+- Last.fm artist image search requires your own Last.fm Pro key; switch the credential mode under [Settings → Playback Source and Lyrics Processing → Integration](betterlyrics://settings/playbacklib/integration).
 - If no image is found, the card falls back to a top track's album cover or the artist's initial.

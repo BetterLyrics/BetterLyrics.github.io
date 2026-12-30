@@ -56,7 +56,7 @@ successful build produces:
 - **Language pack folder (`Langs`)**: `<plugin id>/Langs`
 - **Plugin installation package (`.blp`)**: `<plugin id>/Dist`
 
-Install the `.blp` from the BetterLyrics plugin settings page.
+Install the `.blp` from [Settings → Plugins](betterlyrics://settings/plugins).
 
 > 💡 **Tip**: To improve or add translations later, edit the JSON files in `Langs` and rebuild. Existing translations
 > are kept.

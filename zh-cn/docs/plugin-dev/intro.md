@@ -52,7 +52,7 @@ eng\build.cmd
 * **语言包文件夹 (`Langs`)**：`<插件 ID>/Langs`
 * **插件安装包 (`.blp`)**：`<插件 ID>/Dist`
 
-在 BetterLyrics 的插件设置页中安装 `.blp` 即可。
+在 [设置 → 插件](betterlyrics://settings/plugins) 中安装 `.blp` 即可。
 
 > 💡 **提示**：后续完善或新增多语言支持时，只需修改 `Langs` 中的 JSON 文件并重新编译，已有翻译会被保留。
 

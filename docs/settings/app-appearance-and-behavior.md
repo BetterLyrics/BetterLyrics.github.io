@@ -1,6 +1,6 @@
-# [App Appearance & Behavior](betterlyrics://settings/App)
+# [App Appearance & Behavior](betterlyrics://settings/app/appearance)
 
-The **App Appearance & Behavior** settings page is organized into tabs: Appearance, Window, Shortcuts, System Tray, Widgets (Windows 11 only) and Advanced.
+The **App Appearance & Behavior** settings page is organized into tabs: [Appearance](betterlyrics://settings/app/appearance), [Window](betterlyrics://settings/app/window), [Shortcuts](betterlyrics://settings/app/shortcut), [System Tray](betterlyrics://settings/app/systemtray), [Widgets](betterlyrics://settings/app/widgets) (Windows 11 only) and [Advanced](betterlyrics://settings/app/advanced).
 
 ## Appearance
 
