@@ -4,35 +4,38 @@ Configure the typography, layout, and visual styling of the lyrics text.
 
 ## Typography & Layout
 
-- **Alignment**: Set the horizontal (Left, Center, Right, Justify) and vertical (Top, Center, Bottom, Justify) alignment of the lyrics block. Toggle **Use Internal Lyrics Alignment** to override default rules.
-- **Content Orientation**: Choose whether lyrics text flows **Horizontally** (standard) or **Vertically** (traditional Asian top-to-bottom style).
-- **Lyrics Layer Order**: A drag-and-drop list to reorder how multiple lyric types stack (e.g. Original Text, Translation, Phonetic/Romaji).
+- **Alignment**: Set the alignment of the lyrics block. For horizontal lyrics: Left, Center, Right or Alternating (Left/Right). For vertical lyrics: Top, Center, Bottom or Alternating (Top/Bottom). Enable **Preserve Original Alignment** to use the alignment specified in the lyrics content (TTML only), which disables manual alignment.
+- **Lyrics Content Layout**: Choose whether lyrics text flows **Horizontal** (standard) or **Vertical** (traditional Asian top-to-bottom style). Expand it to find the **Lyrics Layout Sequence** drag-and-drop list, which reorders how lyric layers stack (e.g. Original, Translation, Transliteration).
 - **Auto Wrap**: Automatically wrap long lyric lines to the next line to prevent them from extending beyond the window edges.
-- **Playing Line Top Offset**: Adjust the vertical focal point of the currently playing line (e.g., 50% centers it perfectly, 30% pushes it towards the top of the window).
-- **Line Spacing Factor**:
-  - **Overall Spacing Factor**: Adjusts the vertical gap between separate lyrics lines.
-  - **Inner Spacing Factor**: Adjusts the gap between the Original text, Translation, and Phonetic text within the *same* line.
+- **Layout mode**: Choose how lyric lines are arranged:
+  - **Continuous scrolling**: Lyrics scroll freely; use **Current Line Position** (1-99%, default 50%) to move the vertical focal point of the currently playing line (e.g. 50% centers it, a lower value pushes it toward the top).
+  - **Fixed line count**: Lyrics are arranged in a fixed number of rows (requires Auto Wrap to be off). Configure **Visible lines** (1-10; used when the lyrics only contain the original text, the font size adapts to the count), **Rows with translation or transliteration** (1-10; used when the current lyrics contain an enabled translation or transliteration) and **Current line row** (the 1-based row the current line occupies).
+- **Line Spacing**:
+  - **Overall Line Spacing**: Adjusts the vertical gap between separate lyric lines (0-2x, default 0.5x).
+  - **Inner Line Spacing**: Adjusts the gap between the Original text, Translation, and Transliteration within the *same* line (-0.1x to 2x, default 0.1x).
 
 ## Font Settings
 
-- **Font Family**: Independently select fonts for **CJK** (Chinese/Japanese/Korean) characters and **Western** (English/Latin) characters.
+- **Font Family**: Independently select fonts for **CJK Unified Ideographs** (Chinese/Japanese/Korean) and **Latin Characters**.
 - **Font Weight**: Choose from Thin (100) all the way up to Extra Black (900).
-- **Font Stroke Width**: Add an outline to the text (0-10px) to make it pop against complex backgrounds.
-- **Font Size**: Enable **Auto Adjust** for dynamic sizing, or manually set fixed font sizes (12-256) independently for Phonetic Text, Original Text, and Translated Text.
+- **Lyrics Stroke Width**: Add an outline to the text (0-10px) to make it pop against complex backgrounds.
+- **Font Size**:
+  - In **Continuous scrolling** mode, enable **Auto Adjust** for dynamic sizing, or manually set fixed font sizes (12-256) independently for Transliteration, Original, and Translation.
+  - In **Fixed line count** mode, the font size adapts to the row count; use **Translation size ratio** (20-100%, default 70%) and **Transliteration size ratio** (20-100%, default 55%) to scale the auxiliary tracks.
 
 ## Color & Opacity
 
-- **Font Color**: BetterLyrics provides intelligent color extraction (Adaptive Colored, Adaptive Grayed) or Custom color selection for 5 different states:
-  - Played Stroke (Outline of sung text)
-  - Unplayed Stroke (Outline of unsung text)
-  - Non-current line Font Color (Background lyrics)
-  - Played Foreground Color (Currently sung active text)
-  - Unplayed Foreground Color (Currently unsung active text)
+- **Font Color**: BetterLyrics provides intelligent color extraction — **Adapt to Lyrics Background (Colored)**, **Adapt to Lyrics Background (Grayed)** — or a **Custom** color for 5 different states:
+  - Stroke (Played): Outline of sung text
+  - Stroke (Unplayed): Outline of unsung text
+  - Non-current Line: Background lyrics
+  - Current Line (Played): Currently sung active text
+  - Current Line (Unplayed): Currently unsung active text
 - **Font Opacity**: Fine-tune the transparency levels (0-100%) for:
-  - Phonetic Text
-  - Played Original Text (default 100%)
-  - Unplayed Original Text (default 30% for a faded look)
-  - Translated Text (default 60%)
+  - Transliteration (default 60%)
+  - Original (Played) (default 100%)
+  - Original (Unplayed) (default 30% for a faded look)
+  - Translation (default 60%)
 
-## Card Style
-- **Lyrics Card Style**: Select a preset visual style for how lyrics are framed or presented (if applicable to the current view).
+## Lyrics Card Style
+- **Style**: Select a preset visual style for lyrics share cards (Lyrics Card).

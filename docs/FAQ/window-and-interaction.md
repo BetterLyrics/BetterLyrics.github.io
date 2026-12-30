@@ -2,7 +2,7 @@
 
 ### How to move and resize the window?
 
-If you cannot select or move the window, please check if you have set the `Draggable Area` option to `None` by mistake in the `Window` settings under [`Lyrics Window Management`](betterlyrics://settings/lyricswindowmgr).
+If you cannot select or move the window, please check if you have set the `Draggable Area` option to `None` by mistake in the `Window` settings under [`Lyrics Window Manager`](betterlyrics://settings/lyricswindowmgr).
 
 ### I can't see any buttons / The bottom command bar is hidden
 
@@ -16,10 +16,15 @@ When the window is too small to display the panel, you can only show the playbac
 
 ### What are the default shortcuts?
 
+Only the `Lyrics Window Switcher` shortcut (`Ctrl + Alt + S`) is enabled out of the box. Other shortcuts are pre-filled with the combinations below, but each has its own enable switch in `Settings` -> [`App Appearance & Behavior`](betterlyrics://settings/app) -> `Shortcuts` and only works after you turn it on:
+
 - `Ctrl + Alt + H`: Show/Hide lyrics window
-- `Ctrl + Alt + S`: Switch lyrics window status (mode)
+- `Ctrl + Alt + S`: Open the Lyrics Window Switcher (enabled by default)
 - `Ctrl + Alt + P`: Play/Pause current track
 - `Ctrl + Alt + Right`: Next track
 - `Ctrl + Alt + Left`: Previous track
+- `Ctrl + Alt + R`: Start/stop recording the lyrics window
+- `Ctrl + Alt + C`: Take a screenshot of the lyrics window
+- `Ctrl + Alt + PageUp` / `Ctrl + Alt + PageDown`: Advance / delay per-song lyrics offset (applies only to the song's pinned lyrics source)
 
-> You can go to `Settings` -> [`App Appearance & Behavior`](betterlyrics://settings/app) to change the above shortcuts.
+> The recording and screenshot hotkeys apply only to the lyrics window under the cursor (or the only visible one); with multiple lyrics windows, move the cursor to the target window first.

@@ -193,8 +193,8 @@ export default defineConfig({
                     "link": "/docs/settings/playback-source-and-lyrics-processing/integration"
                   },
                   {
-                    "text": "Realtime Status",
-                    "link": "/docs/settings/playback-source-and-lyrics-processing/realtime-status"
+                    "text": "Song & Lyrics",
+                    "link": "/docs/settings/playback-source-and-lyrics-processing/song-and-lyrics"
                   }
                 ]
               },
@@ -231,8 +231,12 @@ export default defineConfig({
                     "link": "/docs/settings/lyrics-window-manager/lyrics-effect"
                   },
                   {
-                    "text": "Lyrics Background",
+                    "text": "Layers",
                     "link": "/docs/settings/lyrics-window-manager/lyrics-background"
+                  },
+                  {
+                    "text": "Visual Style",
+                    "link": "/docs/settings/lyrics-window-manager/visual-style"
                   }
                 ]
               },
@@ -247,12 +251,20 @@ export default defineConfig({
               {
                 "text": "Plugins",
                 "link": "/docs/settings/plugins"
+              },
+              {
+                "text": "About",
+                "link": "/docs/settings/about"
               }
             ]
           },
           {
             "text": "Music Gallery",
             "link": "/docs/music-gallery"
+          },
+          {
+            "text": "Statistics",
+            "link": "/docs/statistics"
           },
           {
             "text": "Add-ons",
@@ -503,8 +515,8 @@ export default defineConfig({
                     "link": "/zh-cn/docs/settings/playback-source-and-lyrics-processing/integration"
                   },
                   {
-                    "text": "实时状态",
-                    "link": "/zh-cn/docs/settings/playback-source-and-lyrics-processing/realtime-status"
+                    "text": "歌曲与歌词",
+                    "link": "/zh-cn/docs/settings/playback-source-and-lyrics-processing/song-and-lyrics"
                   }
                 ]
               },
@@ -541,8 +553,12 @@ export default defineConfig({
                     "link": "/zh-cn/docs/settings/lyrics-window-manager/lyrics-effect"
                   },
                   {
-                    "text": "歌词背景",
+                    "text": "叠层",
                     "link": "/zh-cn/docs/settings/lyrics-window-manager/lyrics-background"
+                  },
+                  {
+                    "text": "视觉风格",
+                    "link": "/zh-cn/docs/settings/lyrics-window-manager/visual-style"
                   }
                 ]
               },
@@ -557,12 +573,20 @@ export default defineConfig({
               {
                 "text": "插件",
                 "link": "/zh-cn/docs/settings/plugins"
+              },
+              {
+                "text": "关于",
+                "link": "/zh-cn/docs/settings/about"
               }
             ]
           },
           {
             "text": "音乐库",
             "link": "/zh-cn/docs/music-gallery"
+          },
+          {
+            "text": "统计",
+            "link": "/zh-cn/docs/statistics"
           },
           {
             "text": "附加组件",

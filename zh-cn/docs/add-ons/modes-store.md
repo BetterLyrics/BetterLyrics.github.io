@@ -10,9 +10,14 @@ by Owleam
 
 ![](/res/lyrics-window-status/BetterLyrics_LyricsWindow_Narrow_Rhythm_窄屏律动.png?raw=true)
 
-推荐与 <Badge type="info" text="顶部专辑封面 底部歌词布局（紧凑型）" /> 搭配使用
+推荐与 <Badge type="info" text="上封面下歌词布局（紧凑）" /> 搭配使用（内置布局，`.blm` 模式包会自动关联）
 
-<a href="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Narrow_Rhythm_窄屏律动.json" target="_blank">查看配置文件</a>
+<ModeDownloads
+  bundle-url="/res/mode-bundles/BetterLyrics_Mode_Narrow_Rhythm_窄屏律动.blm"
+  mode-url="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Narrow_Rhythm_窄屏律动.json"
+  bundle-label="下载模式 (.blm)"
+  mode-label="仅模式 (.json)"
+/>
 
 
 
@@ -28,7 +33,14 @@ by jayfunc
 
 推荐与 <Badge type="info" text="双栏沉浸布局" /> 搭配使用
 
-<a href="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Immersive_Cover_&_Lyrics_沉浸大图歌词.json" target="_blank">查看配置文件</a>
+<ModeDownloads
+  bundle-url="/res/mode-bundles/BetterLyrics_Mode_Immersive_Cover_&_Lyrics_沉浸大图歌词.blm"
+  mode-url="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Immersive_Cover_&_Lyrics_沉浸大图歌词.json"
+  layout-url="/res/lyrics-window-layouts/BetterLyrics_LayoutProfile_双栏沉浸布局_Immersive_Split_Layout.json"
+  bundle-label="下载模式 + 推荐布局 (.blm)"
+  mode-label="仅模式 (.json)"
+  layout-label="仅布局 (.json)"
+/>
 
 
 
@@ -44,7 +56,14 @@ by jayfunc
 
 推荐与 <Badge type="info" text="快捷控制布局" /> 搭配使用
 
-<a href="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Taskbar_Quick_Controls_Mode_任务栏快捷控制模式.json" target="_blank">查看配置文件</a>
+<ModeDownloads
+  bundle-url="/res/mode-bundles/BetterLyrics_Mode_Taskbar_Quick_Controls_Mode_任务栏快捷控制模式.blm"
+  mode-url="/res/lyrics-window-status/BetterLyrics_LyricsWindow_Taskbar_Quick_Controls_Mode_任务栏快捷控制模式.json"
+  layout-url="/res/lyrics-window-layouts/BetterLyrics_LayoutProfile_Quick_Controls_Layout_快捷控制布局.json"
+  bundle-label="下载模式 + 推荐布局 (.blm)"
+  mode-label="仅模式 (.json)"
+  layout-label="仅布局 (.json)"
+/>
 
 
 
@@ -55,14 +74,14 @@ by jayfunc
 ## 如何安装
 
 ::: tip
-如果有互相关联（即推荐）的布局/模式，为了获得最佳体验，请按照以下步骤进行完整安装：
-1. 先下载并导入对应的**模式**，此时**不要先打开该模式**。
-2. 点击该模式上的“扳手”图标进入配置面板。
-3. 切换到“**布局**”板块，导入推荐的**布局**。
-4. 手动进行关联。
-此时才算完整安装完成。若不需要使用推荐布局，在安装完成模式后手动选取或新建其他布局关联即可。
+`.blm` 模式包会把模式及其推荐布局打包在同一个文件中：
+1. 点击模式卡片上的**下载模式 + 推荐布局 (.blm)**（若推荐布局为内置布局，则点击**下载模式 (.blm)**）。
+2. 如果 BetterLyrics 已注册 `.blm` 文件关联，直接双击下载的 `.blm` 文件即可；否则打开 **设置** -> [**歌词窗口管理**](betterlyrics://settings/LyricsWindowMgr) -> **导入**，拖入或选择该 `.blm` 文件。
+3. **导入模式**对话框会自动填入模式与布局：模式包内引用内置布局时会自动匹配本机的内置布局，自定义布局则作为新的自定义布局添加；如有需要，仍可在右侧替换为已有布局。
+4. 点击**导入**，导入的模式会自动关联所选布局。
+
+如需单独的文件，可使用卡片上的**仅模式 (.json)** / **仅布局 (.json)** 链接。**导入模式**对话框同样支持 `.zip` 模式包以及普通的 `.json` 模式或布局文件。
 :::
 
-1. 点击**查看配置文件**，在新标签页中打开 `.json` 文件。
-2. 在页面上右键并选择**另存为...**（或使用 `Ctrl + S`），将其保存到本地电脑。
-3. 打开 BetterLyrics 设置，进入[**歌词窗口管理**](betterlyrics://settings/LyricsWindowMgr) -> **导入**，然后选择下载的 `.json` 文件以应用该模式/状态。
+1. 点击模式卡片上的**下载模式 + 推荐布局 (.blm)**（或单独的 `.json` 链接），将文件保存到本地。
+2. 打开 BetterLyrics 设置，进入[**歌词窗口管理**](betterlyrics://settings/LyricsWindowMgr) -> **导入**，在**导入模式**对话框中拖入或选择下载的文件。也可以直接双击 `.blm` 文件打开该对话框。

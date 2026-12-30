@@ -1,45 +1,64 @@
 # [App Appearance & Behavior](betterlyrics://settings/App)
 
+The **App Appearance & Behavior** settings page is organized into tabs: Appearance, Window, Shortcuts, System Tray, Widgets (Windows 11 only) and Advanced.
+
 ## Appearance
-This section contains settings for the application's base interface language.
 
-- **Language**: Change the display language of the application. You will need to restart the app for the changes to take effect.
-  - **Restart to Apply Changes**: Provides a one-click restart button.
-  - **Help Us Translate**: Opens the Crowdin platform, inviting you to contribute to BetterLyrics' multi-language localization.
+- **App Theme**: Choose Follow System, Light or Dark for the application UI.
+- **Language**: Change the display language of the application. A banner with **Restart app to apply changes** appears after changing the language.
+- **Font Family**: Choose the font family used by the application interface.
+- **Enhance Control Interactive Animations**: Enables enhanced interactive animations on controls.
 
-## Startup Behaviors
-Controls the default actions when the application starts with Windows.
+### Now Playing Notification
+- **Show Now Playing Popup**: Display a brief popup notification on the corner of the screen when the song changes.
+- **Popup Theme**: Follow System, Light or Dark.
+- **Popup Position**: Top Left, Top Center, Top Right, Left Center, Right Center, Bottom Left, Bottom Center or Bottom Right.
+- **Show on all monitors**: If disabled, the popup will only appear on the primary monitor.
+- **Popup Duration**: How long the popup stays visible (2000-10000 ms, default 3500 ms).
 
-- **Auto Start**: When enabled, BetterLyrics will silently launch at boot and stay in the system tray, ready to respond to music playback.
-- **Auto Open Default Lyrics Window on Startup**: If enabled, the main lyrics floating window (e.g., Desktop mode or Standard mode) will automatically pop up on your screen right after launch.
+## Window
 
-## Exit Behaviors
+### Startup
+- **Auto Start**: Opens the Windows Startup Apps settings page so you can enable BetterLyrics to launch at boot and stay in the system tray.
+- **Show Splash Screen**: Show the splash screen on startup.
+- **Open Music Gallery window on startup**: Automatically open the Music Gallery window on launch.
+- **Auto-open default lyrics window on startup**: Automatically show the default lyrics window right after launch.
 
-- **Exit Application on Lyrics Window Close**: By default, closing the main lyrics window only hides it to the system tray. Checking this option will completely terminate the application when the lyrics window is closed.
+### Music Gallery
+- **Auto-resume playback when Music Gallery window opens**: Resume the previous playback automatically when the Music Gallery window opens.
+- **Stop playback when Music Gallery window is closed**: Stop playback when the Music Gallery window is closed.
+- **Exit app when Music Gallery window is closed**: Terminate the application when the Music Gallery window is closed.
 
-## Global Hotkeys
-BetterLyrics supports global hotkey registration (meaning the software will respond even when running in the background), allowing you to control music and lyrics anytime, anywhere.
+### Lyrics Window
+- **Exit app when lyrics window is closed**: By default, closing a lyrics window only hides it. When this option is enabled, closing the lyrics window exits the application.
 
-You can bind custom key combinations for the following actions:
-- **Show/Hide Lyrics Window**: A quick toggle for the floating window's visibility, perfect for seamlessly switching between work and entertainment.
-- **Switch Lyrics Window Status**: Rapidly cycle through different window modes (Standard, Fullscreen, Docked, Desktop, etc.).
-- **Media Controls**:
-  - Play / Pause
-  - Previous Track
-  - Next Track
-## Now Playing Notifications
+## Shortcuts
 
-BetterLyrics can display a brief Toast notification whenever a new song starts playing.
+BetterLyrics supports global shortcuts (they also work when the app is in the background). Each shortcut has its own enable switch and key recorder. Only the **Lyrics Window Switcher** shortcut is enabled by default; the others are pre-filled but must be enabled to take effect.
 
-- **Enable Notifications**: Show a popup containing the album art, song name, and artist when a track changes.
-- **Corner Position**: Choose which corner of the screen the notification will appear in (e.g., Top Left, Bottom Right, Top Center).
-- **All Monitors**: If enabled, the notification will be shown on all connected monitors instead of just the primary one.
-- **Duration**: Adjust how long the notification stays visible on screen (2000ms to 10000ms).
+- **Show/Hide Lyrics Window Shortcut** (`Ctrl + Alt + H`)
+- **Lyrics Window Switcher Shortcut** (`Ctrl + Alt + S`, enabled by default)
+- **Play/Pause Shortcut** (`Ctrl + Alt + P`)
+- **Next Track Shortcut** (`Ctrl + Alt + Right`)
+- **Previous Track Shortcut** (`Ctrl + Alt + Left`)
+- **Recording hotkey** (`Ctrl + Alt + R`): Start/stop recording the lyrics window. Applies only to the lyrics window under the cursor or the only visible one; with multiple lyrics windows, move the cursor to the target window first.
+- **Screenshot hotkey** (`Ctrl + Alt + C`): Capture the lyrics window. Uses the same target window rule as the recording hotkey.
+- **Per-song lyrics advance shortcut** (`Ctrl + Alt + PageUp`) and **Per-song lyrics delay shortcut** (`Ctrl + Alt + PageDown`): Adjust the per-song lyrics offset (100 ms per press, with a toast showing the result) under the song's pinned lyrics source. Applies only to the current track and is independent of the playback source timeline offset.
 
-## System Tray Behaviors
-
-You can customize how the BetterLyrics icon behaves in your Windows system tray.
+## System Tray
 
 - **Colorful Icon**: Toggle between the standard monochrome icon or a colorful version.
-- **Click Actions**: Assign custom actions for Single Click, Double Click, and Middle Click on the tray icon. 
-  - Available actions include: Do nothing, Toggle Lyrics Window, Open Lyrics Search, Open Music Gallery, Open Stats, Toggle Lyrics Card, or Open Settings.
+- **Click Callback / Double Click Callback / Middle Click Callback**: Assign custom actions for single, double and middle clicks on the tray icon. Available actions: None, Lyrics Window Switcher, Song & Lyrics Window, Music Gallery, Statistics, Lyrics Card, Settings.
+
+## Widgets
+
+Available on Windows 11 with the Widgets board (22H2 / build 22621+).
+
+- **Show lyrics in widget**: Display the current synced lyric line in the Windows widget.
+- **Show playback controls**: Show previous, play or pause, and next buttons on the widget.
+- **Add the widget**: Press `Win + W` to open the widgets board, then pick BetterLyrics from the widget gallery.
+
+## Advanced
+
+- **Write Debug Logs**: Include Debug-level and higher logs. This makes troubleshooting easier but increases log file size. Takes effect after restarting the app.
+- **Check objects not collected by GC**: Runs garbage collection and lists tracked objects that are still alive.

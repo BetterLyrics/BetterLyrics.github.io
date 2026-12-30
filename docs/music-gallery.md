@@ -29,9 +29,13 @@ The bottom edge of the window houses the playback controls.
 - **Playback Controls**: Standard controls (Play, Pause, Previous, Next) along with a Stop button and playback order toggles.
 - **Song Info**: Displays the currently playing track. Tapping it will smoothly transition the entire window into the full-screen **Now Playing Page** (showing the album art and lyrics).
 - **Time/Progress Bar**: Displays the current playback position. Tapping the time will jump to specific positions.
-- **Play Queue**: Click the queue icon to open a flyout menu on the right side, showing your upcoming tracks and playback history.
+- **Play Queue**: The queue button is a toggle. In the gallery view it shows or hides the play queue card on the right side of the window (the track detail view expands to fill the space when the queue is hidden, and the queue scrolls to the currently playing item when shown). In the full-screen Now Playing page it opens the queue in a flyout.
 
 *Note: If BetterLyrics is currently hooked into an external playback source (like Spotify or Apple Music), the Now Playing Bar will be replaced by a prompt indicating that an external source is active.*
+
+### Now Playing Page
+
+Tapping the song info transitions to the full-screen Now Playing page with album art and lyrics. Right-click the album art to view its original width and height, open it in the default image app, save it, copy it, or open the album art folder.
 
 ## Context Actions
 

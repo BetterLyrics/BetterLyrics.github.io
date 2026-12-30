@@ -2,20 +2,29 @@
 
 ### Incorrect lyrics displayed (Mismatch)
 
-- Please go to `Settings` -> [`Playback Sources`](betterlyrics://settings/playbacklib) -> `Lyrics Search Strategy` and select `Best Match`.
+- Please go to `Settings` -> [`Playback Sources`](betterlyrics://settings/playbacklib) -> open the wrench icon of your playback source -> `Configure Lyrics Sources` -> `Lyrics Search Strategy` and select `Best Match`.
 
   > Note: For each song, the first time using Best Match will take about 10 seconds. Please be patient.
 
-- Or open the lyrics search window to manually search for the correct lyrics.
+- Or use the [Song & Lyrics](betterlyrics://lyrics/search) window to correct the match manually: edit the mapped Title/Artist/Album if needed, click `Search Lyrics`, select the right result and click `Save & Apply`. This pins that lyrics source to the song.
 
-> [The lyrics search window](betterlyrics://lyrics/search) can be opened in one of the following ways:
+> [The Song & Lyrics](betterlyrics://lyrics/search) window can be opened in one of the following ways:
 >
-> - Move the mouse to the lower area of the window until the bottom control bar appears, click the More button (ellipsis) on the right, and then select "Manual Lyrics Search".
-> - Right-click the software icon in the system tray and select "Lyrics Search Window".
+> - Move the mouse to the lower area of the window until the bottom control bar appears, click the More button (ellipsis) on the right, and then select "Song & Lyrics".
+> - Right-click the software icon in the system tray and select "Song & Lyrics".
+
+### Lyrics are consistently early or late
+
+- **Per song**: Open the [Song & Lyrics](betterlyrics://lyrics/search) window and adjust **Per-song lyrics offset** (positive values show lyrics earlier, negative values show them later). It is saved automatically, follows the current lyrics source and only applies to that song. You can also use the per-song lyrics advance / delay shortcuts (enable them under `Settings` -> [`App Appearance & Behavior`](betterlyrics://settings/app) -> `Shortcuts`).
+- **For a whole player**: Adjust **Playback source timeline offset** in that playback source's settings (independent of the per-song offset and stacked with it).
 
 ### Lyrics keep moving back and forth (Timeline jumping)
 
-Go to `Settings` -> [`Playback Sources`](betterlyrics://settings/playbacklib) > Disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
+Go to `Settings` -> [`Playback Sources`](betterlyrics://settings/playbacklib) -> open the wrench icon of your playback source -> disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
+
+### How do I save lyrics?
+
+In the [Song & Lyrics](betterlyrics://lyrics/search) window, use **Save lyrics** (dropdown in the Lyrics Preview header) to export `.lrc` or `.ttml`. Format options (word-synced lyrics, translation, transliteration, combined lines), file name pattern and save folder are configured under `Settings` -> [`Playback Sources`](betterlyrics://settings/playbacklib) -> `Lyrics Processing` -> `Lyrics Saving`.
 
 ### How to set up local lyrics sources?
 
@@ -38,7 +47,7 @@ The software supports two methods:
 > We recommend the following ways to check music file tag information:
 >
 > - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Browse local song metadata.
-> - If **Step 1: Add Folder** is completed, go to the BetterLyrics `Music Library` and click the three dots icon (···) on the right of a music entry to show parsed metadata (may differ from actual info).
+> - If **Step 1: Add Folder** is completed, go to the BetterLyrics `Music Gallery` and click the three dots icon (···) on the right of a music entry to show parsed metadata (may differ from actual info).
 
 > To ensure smooth matching for the **Embedded Lyrics** method, the following tools are recommended:
 >
@@ -47,7 +56,7 @@ The software supports two methods:
 
 ### Partial garbled text in lyrics
 
-This is usually a default font setting issue. Go to `Settings` -> [`Lyrics Window Management`](betterlyrics://settings/lyricswindowmgr) -> `Lyrics Style` -> `Font Family` -> Select `Arial` to get the most stable display effect.
+This is usually a default font setting issue. Go to `Settings` -> [`Lyrics Window Manager`](betterlyrics://settings/lyricswindowmgr) -> `Lyrics Style` -> `Font Family` -> select `Arial` (for CJK / Latin characters) to get the most stable display effect.
 
 ## How do I load local lyric files (.lrc, .ttml)?
 

@@ -55,14 +55,12 @@ Recommended for use with <Badge type="info" text="Taskbar Quick Controls Mode" /
 ## Installation Guide
 
 ::: tip
-If there is a mutually associated (recommended) layout/mode, to get the best experience, please follow these steps for a complete installation:
-1. First, download and import the corresponding **Mode** from the **Modes Store**, but **do not open this mode yet**.
-2. Find the newly imported mode in the Lyrics Window Management, and click its "wrench" icon to enter the configuration panel.
-3. Switch to the "**Layout**" section, and import this recommended **Layout** you just downloaded.
-4. Manually associate this layout with the mode.
-At this point, the complete installation is considered finished.
+If this layout is recommended for a mode, you can get both in a single `.blm` package:
+1. On the **Modes Store**, find the corresponding mode card and click **Download mode + recommended layout (.blm)** — the mode and this layout are bundled in one file. (If you already have a mode, you can also save just this layout with the **View config file** link above.)
+2. Double-click the `.blm` file if BetterLyrics has the file association, or open **Settings** -> [**Lyrics Window Manager**](betterlyrics://settings/LyricsWindowMgr) -> **Import** and drop or choose it there.
+3. The **Import mode** dialog opens with the mode and layout prefilled; click **Import** and the imported mode is linked to this layout automatically.
 :::
 
 1. Click **View config file** to open the `.json` file in a new tab.
 2. Right-click on the page and select **Save as...** (or use `Ctrl + S`) to save it to your computer.
-3. Open BetterLyrics, go to **Settings** -> [**Lyrics Window Management**](betterlyrics://settings/LyricsWindowMgr) -> scroll to the target mode and click the wrench icon to open the configuration panel, switch to the **Layout** tab, and click **Import**.
+3. Open BetterLyrics, go to **Settings** -> [**Lyrics Window Manager**](betterlyrics://settings/LyricsWindowMgr) -> scroll to the target mode and click the wrench icon to open the configuration panel, switch to the **Layout** tab, and click **Import**. (You can also drop or choose a layout file in the **Import mode** dialog while importing a mode.)

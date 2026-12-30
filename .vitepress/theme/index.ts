@@ -3,6 +3,7 @@ import './custom.css'
 
 import Layout from './Layout.vue'
 import NotFound from './NotFound.vue'
+import ModeDownloads from './ModeDownloads.vue'
 
 import { nextTick } from 'vue'
 
@@ -10,7 +11,9 @@ export default {
   extends: DefaultTheme,
   Layout: Layout,
   NotFound: NotFound,
-  enhanceApp({ router }) {
+  enhanceApp({ app, router }) {
+    app.component('ModeDownloads', ModeDownloads)
+
     if (typeof window === 'undefined') return
 
     router.onAfterRouteChanged = () => {

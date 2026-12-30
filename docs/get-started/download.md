@@ -12,6 +12,14 @@ If you prefer to download from the GitHub Releases page, you can also visit the 
 
 [Click here to visit the GitHub Releases page](https://github.com/jayfunc/BetterLyrics/releases/latest)
 
+## Dev Builds
+
+Development builds are produced by CI from the `dev` branch:
+
+[Latest Dev Build](https://github.com/jayfunc/BetterLyrics/actions/workflows/build-dev.yml)
+
+Dev builds install side by side with the stable release and may be unstable.
+
 ## Visual Studio
 
 If you are a developer or want to build BetterLyrics from source code, you can clone this repository and use Visual Studio to build the project.
@@ -20,11 +28,6 @@ If you are a developer or want to build BetterLyrics from source code, you can c
 git clone https://github.com/jayfunc/BetterLyrics.git
 ```
 
-Before building, please perform the following replacements:
+Local builds generate placeholder `LastFM` and `Discord` constants automatically when the real credential files are missing, so no manual file replacement is required.
 
-- `src/BetterLyrics.DotNet`
-  - `BetterLyrics.Core/Constants`
-    - `DiscordTemplate` -> `Discord.cs`
-    - `LastFMTemplate` -> `LastFM.cs`
-
-Add `https://pkgs.dev.azure.com/dotnet/CommunityToolkit/_packaging/CommunityToolkit-Labs/nuget/v3/index.json` to the NuGet source if necessary.
+If necessary, add `https://pkgs.dev.azure.com/dotnet/CommunityToolkit/_packaging/CommunityToolkit-Labs/nuget/v3/index.json` to your NuGet sources.

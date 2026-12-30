@@ -20,7 +20,21 @@ If BetterLyrics is not displaying lyrics after launch, or if the text/progress i
 **Is BetterLyrics ignoring the application?**
 
 * Go to BetterLyrics **Settings** -> **Playback Source**.
-* Check if your player's name is in the source list and ensure the option to "Listen to new playback sources" is enabled.
+* Check if your player's name is in the source list and ensure the option to "Listen to new playback sources" is enabled. Sources that are disabled are marked with a **Not listening** badge.
+
+---
+
+## Getting Started Guide
+
+On first launch, BetterLyrics shows a five-step **Getting Started** guide that covers the main features and basics:
+
+1. **Welcome to BetterLyrics**: keep using your favorite player as usual — BetterLyrics detects the playing song and shows its lyrics in a separate lyrics window.
+2. **Start from the system tray**: the tray menu opens the Lyrics Window Switcher, Song & Lyrics, Music Gallery, Statistics, Lyrics Card and Settings. A default lyrics window is created on first launch.
+3. **Lyrics windows that fit your desktop**: create multiple windows, bind them to monitors, and pick a window mode (including Wallpaper mode with Wallpaper Engine support).
+4. **Connect your music and lyrics**: manage playback sources, add local/SMB/FTP folders in the Media Library, pick lyrics sources per playback source, pin a source or adjust the lyrics offset, and extend lyrics sources with plugins.
+5. **Make it yours**: adjust appearance, translation and shortcuts in Settings; the search box in Settings jumps straight to any option.
+
+Closing the guide marks it complete. You can replay it at any time from **Settings → About → Getting Started → Replay Guide**.
 
 ---
 

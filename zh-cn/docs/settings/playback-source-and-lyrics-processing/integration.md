@@ -1,18 +1,26 @@
-# 外部集成
+# 集成
 
-将 BetterLyrics 连接到第三方服务，并定义相关的 API 凭证。
+将 BetterLyrics 连接到第三方服务，并定义相关的 API 凭据。
 
 ## Last.fm
-- **授权认证**：点击认证按钮前往浏览器连接你的 Last.fm 账号。
-- **个人资料**：成功连接后，将在此展示你的用户名、累计播放次数以及注册日期。可点击按钮手动刷新。
+- **授权 / 取消授权**：授予或撤销 BetterLyrics 访问你的 Last.fm 账号的权限（授权在浏览器中完成）。
+- **API 凭据**：
+  - **内置密钥（仅上传听歌记录）**：默认模式。使用随应用内置的密钥上传听歌记录，无法读取用户资料与使用 Last.fm 封面搜索。
+  - **自备 Pro 密钥**：填写自己的 Last.fm API Key 与 Shared Secret，以启用用户资料读取与 Last.fm 封面搜索。读取用户资料和封面需自备 Last.fm Pro 密钥。
+- **个人资料**：成功连接后展示你的用户名、累计播放次数以及注册日期（使用 Pro 密钥时可用，可点击按钮手动刷新）。
+
+## ListenBrainz
+- **令牌**：粘贴你的 ListenBrainz 用户令牌并点击保存按钮进行连接。连接成功后**用户名**会显示对应账号。
+- **断开连接**：移除已保存的令牌。
+- 各播放源的独立开关位于[播放源配置](/zh-cn/docs/settings/playback-source-and-lyrics-processing/playback-source)。
 
 ## Discord
-- **Discord 状态展示**：开启后，在你的 Discord 个人状态中展示正在听的歌曲。
+- **Discord 状态展示**：连接激活时显示当前的 Discord 用户名。
 - **专辑封面来源**：选择在 Discord 状态缩略图中显示的专辑封面是从哪里获取的（无、iTunes、酷狗音乐、Last.fm）。
 
-## 自定义数据库与 Token
-- **amll-ttml-db**：输入自定义的 Base URL 以连接外部的 AMLL (Apple Music Lossless) TTML 逐字歌词数据库。
-- **Apple Music Media-User-Token**：填入你提取的个人 Apple Music Token，以直接从苹果服务器拉取官方逐字歌词。*由于包含一定风险，请自行斟酌使用。*
+## 自定义数据库
+- **amll-ttml-db**：输入自定义的 Base URL 并保存，以连接外部的 AMLL (Apple Music Lossless) TTML 逐字歌词数据库。
+- **Apple Music Media-User-Token**：填入你的个人 Apple Music Token 并保存，以直接从苹果服务器拉取官方逐字歌词。*由于包含一定风险，请自行斟酌使用。*
 
 ## Apple Music Media-User-Token Extraction
 
