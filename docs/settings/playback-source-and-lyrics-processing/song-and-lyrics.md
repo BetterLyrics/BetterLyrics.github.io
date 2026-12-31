@@ -5,7 +5,7 @@ The **Song & Lyrics** window shows how the lyrics for the current song were reso
 ## Opening the Window
 
 - Right-click the BetterLyrics icon in the system tray and choose **Song & Lyrics**.
-- Hover over the bottom edge of a lyrics window until the control bar appears, click the **More (...)** button and choose **Song & Lyrics**.
+- Hover over the bottom edge of a lyrics window until the control bar appears, click the <AppIcon name="MoreHorizontal" /> **More (...)** button and choose **Song & Lyrics**.
 
 ## Song Info & Diagnostics (Left Column)
 

@@ -16,8 +16,8 @@ Layout profiles are divided into two categories:
 
 On any profile card, you can:
 1. **Apply**: Click the card to apply the layout to the current lyrics window. A real-time preview is displayed on the card.
-2. **Edit (Wrench Icon)**: Opens the **Visual Layout Editor** ([see Visual Layout Editor](/docs/settings/lyrics-window-manager/layout-editor)) to customize the layout. *(Note: Default profiles cannot be edited directly; you must duplicate them first).*
-3. **More Options (...)**:
+2. <AppIcon name="Wrench" /> **Edit (Wrench Icon)**: Opens the **Visual Layout Editor** ([see Visual Layout Editor](/docs/settings/lyrics-window-manager/layout-editor)) to customize the layout. *(Note: Default profiles cannot be edited directly; you must duplicate them first).*
+3. <AppIcon name="MoreHorizontal" /> **More Options (...)**:
    - **Duplicate**: Duplicates the profile so you can edit it.
    - **Export**: Exports the layout file to share with others.
    - **Delete**: Removes a custom profile.

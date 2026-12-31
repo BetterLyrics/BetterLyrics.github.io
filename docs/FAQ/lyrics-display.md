@@ -2,7 +2,7 @@
 
 ### Incorrect lyrics displayed (Mismatch)
 
-- Please go to [Settings → Playback Source and Lyrics Processing](betterlyrics://settings/playbacklib/general) -> open the wrench icon of your playback source -> `Configure Lyrics Sources` -> `Lyrics Search Strategy` and select `Best Match`.
+- Please go to [Settings → Playback Source and Lyrics Processing](betterlyrics://settings/playbacklib/general) -> open the <AppIcon name="Wrench" /> wrench icon of your playback source -> `Configure Lyrics Sources` -> `Lyrics Search Strategy` and select `Best Match`.
 
   > Note: For each song, the first time using Best Match will take about 10 seconds. Please be patient.
 
@@ -10,7 +10,7 @@
 
 > [The Song & Lyrics](betterlyrics://lyrics/search) window can be opened in one of the following ways:
 >
-> - Move the mouse to the lower area of the window until the bottom control bar appears, click the More button (ellipsis) on the right, and then select "Song & Lyrics".
+> - Move the mouse to the lower area of the window until the bottom control bar appears, click the <AppIcon name="MoreHorizontal" /> More button (ellipsis) on the right, and then select "Song & Lyrics".
 > - Right-click the software icon in the system tray and select "Song & Lyrics".
 
 ### Lyrics are consistently early or late
@@ -20,7 +20,7 @@
 
 ### Lyrics keep moving back and forth (Timeline jumping)
 
-Go to [Settings → Playback Source and Lyrics Processing](betterlyrics://settings/playbacklib/general) -> open the wrench icon of your playback source -> disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
+Go to [Settings → Playback Source and Lyrics Processing](betterlyrics://settings/playbacklib/general) -> open the <AppIcon name="Wrench" /> wrench icon of your playback source -> disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
 
 ### How do I save lyrics?
 
@@ -47,7 +47,7 @@ The software supports two methods:
 > We recommend the following ways to check music file tag information:
 >
 > - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Browse local song metadata.
-> - If **Step 1: Add Folder** is completed, go to the BetterLyrics `Music Gallery` and click the three dots icon (···) on the right of a music entry to show parsed metadata (may differ from actual info).
+> - If **Step 1: Add Folder** is completed, go to the BetterLyrics `Music Gallery` and click the <AppIcon name="MoreHorizontal" /> three dots icon (···) on the right of a music entry to show parsed metadata (may differ from actual info).
 
 > To ensure smooth matching for the **Embedded Lyrics** method, the following tools are recommended:
 >

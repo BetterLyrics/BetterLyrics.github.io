@@ -6,15 +6,15 @@ The **Lyrics Window Manager** allows you to manage and customize individual lyri
 
 The page header provides:
 
-- **Current monitor layout**: Opens a flyout showing how your monitors are arranged, with a button to open the system display settings.
+- <AppIcon name="Desktop" /> **Current monitor layout**: Opens a flyout showing how your monitors are arranged, with a button to open the system display settings.
 - **Import**: Imports a mode package or file (see below).
 - **Create from template**: Creates a new window from Standard, Desktop, Docked, Fullscreen, Narrow, Taskbar or Wallpaper mode.
-- **More actions**: Contains the **Multi-Window Mode** toggle, **Configure Music Gallery embedded lyrics window** and **Visit Modes Store**.
+- <AppIcon name="MoreHorizontal" /> **More actions**: Contains the **Multi-Window Mode** toggle, **Configure Music Gallery embedded lyrics window** and **Visit Modes Store**.
 
 Below, you will see a list of your current lyrics windows (e.g., Standard Mode, Desktop Mode, etc.). Drag cards to reorder them.
 
 - **Multi-Window Mode**: Enable it from **More actions** to display more than one lyrics window at the same time.
-- **Window card actions**: Click the **wrench icon** on a card to open its configuration panel. Use the ellipsis button on a card to:
+- **Window card actions**: Click the <AppIcon name="Wrench" /> **wrench icon** on a card to open its configuration panel. Use the <AppIcon name="MoreHorizontal" /> ellipsis button on a card to:
   - **Duplicate**: Create a copy of this window configuration.
   - **Copy and transform to**: Duplicate the configuration and convert it to Standard, Desktop, Docked, Fullscreen, Narrow, Taskbar or Wallpaper mode.
   - **Export**: Choose **Mode only…** to export a `.json` mode file, or **Mode with layout…** to export a `.blm` mode package bundling the mode and its bound layout (available when the bound layout exists).
@@ -27,7 +27,7 @@ Below, you will see a list of your current lyrics windows (e.g., Standard Mode, 
 
 ## Window Configuration Panel
 
-Click the **wrench icon** on any window card to open the **Configuration Panel**. This panel contains 7 tabs for deep customization of that specific window:
+Click the <AppIcon name="Wrench" /> **wrench icon** on any window card to open the **Configuration Panel**. This panel contains 7 tabs for deep customization of that specific window:
 
 1. **[Window](/docs/settings/lyrics-window-manager/window)**: Configure basic window behaviors like Appbar, Always on Top, output methods and monitor placement.
 2. **[Layout](/docs/settings/lyrics-window-manager/layout)**: Select or edit the layout profile for this window using the Visual Layout Editor.

@@ -1,3 +1,31 @@
+/* Fluent app icons (same icon set as the BetterLyrics app) */
+.app-icon {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.16em;
+  flex-shrink: 0;
+}
+
+.vp-doc h2 .app-icon,
+.vp-doc h3 .app-icon {
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.4em;
+  color: var(--vp-c-brand-1);
+}
+
+.vp-doc li > .app-icon:first-child {
+  margin-right: 0.4em;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc p > .app-icon:not(:first-child),
+.vp-doc li > .app-icon:not(:first-child) {
+  margin-left: 0.15em;
+  margin-right: 0.2em;
+}
+
 /* Custom Components for VitePress */
 :root {
   --vp-c-brand-1: #f4ae26;

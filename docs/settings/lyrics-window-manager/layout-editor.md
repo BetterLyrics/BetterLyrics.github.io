@@ -45,8 +45,8 @@ When you click to select a component on the canvas, it will be highlighted (with
 
 To facilitate editing complex layouts, the editor provides a range of view and history control features:
 
-* **Hand Tool**: Click the hand icon on the top toolbar to activate. Once activated, you can freely pan the view by dragging the canvas.
-* **Zoom Controls**: Use the magnifying glass icons on the top toolbar to adjust the canvas scale, or click "Reset Zoom" to make the canvas automatically fit the current available space.
+* **Hand Tool**: Click the <AppIcon name="ArrowMove" /> hand icon on the top toolbar to activate. Once activated, you can freely pan the view by dragging the canvas.
+* **Zoom Controls**: Use the <AppIcon name="ZoomIn" /> magnifying glass icons on the top toolbar to adjust the canvas scale, or click "Reset Zoom" to make the canvas automatically fit the current available space.
 * **Minimap Navigation**: When the canvas is zoomed in and exceeds the current visible window area, a minimap will automatically hover in the bottom right corner. Drag the highlighted box in the minimap to quickly pan the view across large areas of the canvas.
 * **Undo & Redo**: The editor automatically records every step of your modifications, allowing you to undo mistaken actions at any time using keyboard shortcuts.
 

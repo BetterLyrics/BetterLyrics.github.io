@@ -12,7 +12,7 @@ Configure the core logic for how BetterLyrics connects to and fetches data from 
 > [!NOTE]
 > **Local Lyrics Search Provider:** If you enable or prioritize the Local Lyrics search provider, remember that you must add your local lyrics folder to the [Media Library](../media-library.md) first.
 
-Click the **wrench icon** next to any provider in the list to open its configuration panel. The panel has a breadcrumb bar at the top and a back button; its main page covers the provider's general options and links to three subpages: **Song info correction**, **Configure Album Art Sources** and **Configure Lyrics Sources**.
+Click the <AppIcon name="Wrench" /> **wrench icon** next to any provider in the list to open its configuration panel. The panel has a breadcrumb bar at the top and a back button; its main page covers the provider's general options and links to three subpages: **Song info correction**, **Configure Album Art Sources** and **Configure Lyrics Sources**.
 
 ### Main Page
 - **Listen to this playback source**: Toggle whether BetterLyrics should connect to this specific player at all.

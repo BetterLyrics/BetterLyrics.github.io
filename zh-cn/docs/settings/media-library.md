@@ -4,10 +4,10 @@
 
 ## 媒体源
 你可以添加多个目录以供 BetterLyrics 扫描本地音频文件。使用页面顶部的**添加**拆分按钮：直接点击可添加本地文件夹，或展开下拉菜单选择**本地文件夹**、**SMB**、**FTP** 或 **WebDAV**。支持以下类型的源：
-- **本地文件夹 (Local Folder)**：标准的本地硬盘和目录。
-- **SMB**：Windows 局域网共享文件夹。
-- **FTP**：标准 FTP 服务器。
-- **WebDAV**：WebDAV 网络驱动器。
+- <AppIcon name="Folder" /> **本地文件夹 (Local Folder)**：标准的本地硬盘和目录。
+- <AppIcon name="PlugConnected" /> **SMB**：Windows 局域网共享文件夹。
+- <AppIcon name="Globe" /> **FTP**：标准 FTP 服务器。
+- <AppIcon name="Cloud" /> **WebDAV**：WebDAV 网络驱动器。
 
 远程来源需要填写服务器地址、端口、用户名、密码与路径（**名称**留空将自动生成默认名称）。在添加来源对话框中，也可以直接拖入文件夹（FTP 来源可拖入 FTP 链接），无需手动浏览选择。
 

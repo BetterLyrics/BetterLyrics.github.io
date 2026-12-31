@@ -7,16 +7,16 @@ The **About** page contains app updates, the Getting Started tour, cache and dia
 - **Check for updates**: Manually checks for a new version and shows the last checked time.
 - When an update is available, use **Update in Microsoft Store** to open the store page.
 
-## Getting Started
+## :icon[QuestionCircle] Getting Started
 
 - **Replay Guide**: Reopens the five-step Getting Started tour, which introduces the system tray, lyrics windows, playback and lyrics sources, and personalization. The guide appears automatically on first launch; closing it marks onboarding as complete.
 
-## Cache
+## :icon[Folder] Cache
 
 - **Open in File Explorer**: Opens the cache folder (lyrics cache, album art cache and logs).
 - **Clear Cache Files**: Deletes the lyrics cache and album art cache. Log files are kept.
 
-## Diagnostics
+## :icon[PulseSquare] Diagnostics
 
 - **Export diagnostics**: Saves a `.zip` archive to help with issue reports, with progress shown while packing. It contains the application logs, Windows event logs, WER crash reports, GPU/driver info, `settings.json`, environment/playback info and recent crash dumps.
   > [!NOTE]
@@ -26,20 +26,20 @@ The **About** page contains app updates, the Getting Started tour, cache and dia
   - When enabled, a notice reports **Crash dumps enabled** and offers **Disable**.
   - To attach a dump: enable crash dumps, reproduce the crash, then export diagnostics again.
 
-## App Data
+## :icon[Database] App Data
 
 - **Open in File Explorer**: Opens the app data folder, which holds settings, databases, plugins and saved captures (screenshots, recordings, share images and album art).
-- **Backup & restore**:
+- <AppIcon name="History" /> **Backup & restore**:
   - **Export data**: Saves the app data folder as a `.zip` backup.
   - **Import data**: Replaces the current app data with a backup `.zip` and restarts the app. The backup is validated first, the current data is backed up before overwriting and restored automatically if the import fails. Sign-in credentials (Last.fm, ListenBrainz, etc.) are stored separately and are not included in backups.
 
-## Open Source Licenses
+## :icon[Document] Open Source Licenses
 
 - **View**: Opens a license viewer listing the third-party components bundled with the app and their license notices, together with the GPL-3.0 license for BetterLyrics itself.
 
 ## Credits
 
-Click the **heart** button next to the version number to play the interactive CRT-style credits sequence. While it is playing, press `Space` to pause, `↑`/`↓` to change speed, `←`/`→` to jump between chapters, `R` to rewind, and `Esc` (or click anywhere) to exit.
+Click the <AppIcon name="Heart" /> **heart** button next to the version number to play the interactive CRT-style credits sequence. While it is playing, press `Space` to pause, `↑`/`↓` to change speed, `←`/`→` to jump between chapters, `R` to rewind, and `Esc` (or click anywhere) to exit.
 
 ## Project Links
 

@@ -4,10 +4,10 @@ Manage your local music folders and scanning behaviors.
 
 ## Media Sources
 You can add multiple directories to scan for local audio files. Use the **Add** split button in the page header: click it directly to add a local folder, or open its dropdown to choose **Local Folder**, **SMB**, **FTP** or **WebDAV**. The following source types are supported:
-- **Local Folder**: Standard local drives and directories.
-- **SMB**: Windows network shares.
-- **FTP**: Standard FTP servers.
-- **WebDAV**: Web-based distributed authoring and versioning servers.
+- <AppIcon name="Folder" /> **Local Folder**: Standard local drives and directories.
+- <AppIcon name="PlugConnected" /> **SMB**: Windows network shares.
+- <AppIcon name="Globe" /> **FTP**: Standard FTP servers.
+- <AppIcon name="Cloud" /> **WebDAV**: Web-based distributed authoring and versioning servers.
 
 For remote sources, fill in the server address, port, username, password and path (the **Name** can be left blank to auto-generate one). In the add-source dialog you can also drag a folder (or an FTP link for FTP sources) into the dialog instead of browsing.
 

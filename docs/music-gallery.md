@@ -12,7 +12,7 @@ The Music Gallery window is composed of a sidebar for navigation, a main viewer 
   - Right-click or use the ... menu on any playlist to remove it or open its location in the File Explorer.
   - Use the **New Playlist** and **Import from File** buttons to add new collections.
 - **Folder Tree**: A hierarchical tree view of all the folders configured in your Media Library. You can browse through your local directories, SMB shares, FTP, and WebDAV sources directly, similar to a file manager.
-- **Media Settings Shortcut**: A small gear icon that quickly takes you to [Settings → Media Library](betterlyrics://settings/medialib) to configure your sources.
+- **Media Settings Shortcut**: A <AppIcon name="Settings" /> small gear icon that quickly takes you to [Settings → Media Library](betterlyrics://settings/medialib) to configure your sources.
 
 ### Main Viewer (Center Panel)
 

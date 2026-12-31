@@ -63,4 +63,4 @@ If this layout is recommended for a mode, you can get both in a single `.blm` pa
 
 1. Click **View config file** to open the `.json` file in a new tab.
 2. Right-click on the page and select **Save as...** (or use `Ctrl + S`) to save it to your computer.
-3. Open BetterLyrics, go to [**Settings → Lyrics Window Manager**](betterlyrics://settings/lyricswindowmgr) -> scroll to the target mode and click the wrench icon to open the configuration panel, switch to the **Layout** tab, and click **Import**. (You can also drop or choose a layout file in the **Import mode** dialog while importing a mode.)
+3. Open BetterLyrics, go to [**Settings → Lyrics Window Manager**](betterlyrics://settings/lyricswindowmgr) -> scroll to the target mode and click the <AppIcon name="Wrench" /> wrench icon to open the configuration panel, switch to the **Layout** tab, and click **Import**. (You can also drop or choose a layout file in the **Import mode** dialog while importing a mode.)

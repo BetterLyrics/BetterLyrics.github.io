@@ -1,6 +1,29 @@
 import { defineConfig } from 'vitepress'
 import footnote from 'markdown-it-footnote'
 
+// Lets headings reuse the same Fluent icons as the app via a `:icon[Name]` prefix,
+// stripping the marker from the heading text so anchors and outlines stay clean.
+function appIconHeadings(md: any) {
+  md.core.ruler.before('anchor', 'app-icon-heading', (state: any) => {
+    for (let i = 0; i < state.tokens.length; i++) {
+      const token = state.tokens[i]
+      if (token.type !== 'heading_open') continue
+      const inline = state.tokens[i + 1]
+      if (!inline || inline.type !== 'inline') continue
+      const marker = inline.content.match(/^:icon\[([A-Za-z0-9]+)\]\s+/)
+      if (!marker) continue
+      inline.content = inline.content.slice(marker[0].length)
+      const first = inline.children[0]
+      if (first && first.type === 'text') {
+        first.content = first.content.slice(marker[0].length)
+      }
+      const iconToken = new state.Token('html_inline', '', 0)
+      iconToken.content = `<AppIcon name="${marker[1]}" /> `
+      inline.children.unshift(iconToken)
+    }
+  })
+}
+
 export default defineConfig({
   ignoreDeadLinks: true,
   title: 'BetterLyrics',
@@ -12,6 +35,7 @@ export default defineConfig({
   markdown: {
     config: (md) => {
       md.use(footnote)
+      md.use(appIconHeadings)
     }
   },
   locales: {
