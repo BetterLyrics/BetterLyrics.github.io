@@ -2,6 +2,20 @@
 
 The **Lyrics Window Manager** allows you to manage and customize individual lyrics windows. BetterLyrics supports displaying multiple lyrics windows simultaneously, and each window can have its own completely independent configuration.
 
+## Default Windows and Use Cases
+
+On first launch, BetterLyrics creates one default window for each built-in mode. Only **Standard Mode** is marked as the default window and opens automatically when eligible. The default form and typical use case of each mode are listed below:
+
+| Mode | Default Form | Use Case |
+| :--- | :--- | :--- |
+| **Standard Mode** | Regular window centered on screen, album art on the left and lyrics on the right | Your main lyrics window: read lyrics while working, freely move, resize and adjust it |
+| **Desktop Mode (Transparent)** | Locked, borderless and always on top by default; lyrics only, colored from the window edge | Desktop lyrics widget: floats above other apps, stays out of the taskbar and Alt+Tab, with the content below visible through the window |
+| **Docked Mode** | Reserves dedicated screen-edge space like the system taskbar (top or bottom); lyrics only | Always-present lyrics bar on a screen edge: maximized windows never cover it, and playback controls stay usable while locked |
+| **Fullscreen Mode** | Fills the entire monitor, album art above lyrics | Immersive listening, or display on a secondary screen, TV or projector |
+| **Narrow Mode** | Tall narrow window, compact album-art-on-top layout | A corner or side strip that takes little horizontal space — good beside chat or reading apps, and a match for vertical styles in the Modes Store |
+| **Taskbar Mode** | Pinned to the Windows taskbar and aligned with its position; compact album-art-on-left layout with left-aligned, non-wrapping lyrics | Put lyrics directly on the taskbar without taking up extra desktop space |
+| **Wallpaper Mode** | Locked to the desktop layer, lyrics only, linked to a Wallpaper Engine wallpaper | Pairs with dynamic wallpapers: shown only when the linked wallpaper is active, with lyrics sitting behind desktop icons as part of the wallpaper |
+
 ## Managing Windows
 
 The page header provides:
